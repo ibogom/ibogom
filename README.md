@@ -36,12 +36,15 @@ I'm a **full stack team lead** in **Riga, Latvia** 🇱🇻 with more than ten y
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,vite,tailwind,redux,vue,nodejs,nestjs,fastapi,graphql,prisma&perline=14" alt="Frontend and backend" />
   <br />
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,dynamodb,aws,docker,nginx,webpack,jest,vitest,cypress,storybook,git,githubactions&perline=12" alt="Data, cloud and tooling" />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,dynamodb,redis,kafka,rabbitmq,aws,docker,kubernetes,terraform,cloudflare,vercel,jest,vitest,cypress,figma,githubactions&perline=17" alt="Data, cloud and tooling" />
 </p>
 
-- **AI:** LangGraph, Deep Agents, mem0, A2A, agentgateway, fal.ai, Magnific, LLM proxy with telemetry, sandboxed model runtimes
-- **Backend:** Node.js, NestJS, Fastify, Express, Python, FastAPI, Prisma, TypeORM, REST, GraphQL
-- **Frontend:** React, Next.js, TypeScript, Konva.js, Tailwind, micro-frontends
+- **AI:** LangGraph, Deep Agents, mem0, A2A, agentgateway, MCP, RAG (pgvector, Qdrant), OpenAI, Anthropic, Gemini, fal.ai, Magnific, LLM proxy with telemetry
+- **Backend:** Node.js, NestJS, Fastify, Express, Python, FastAPI, Prisma, TypeORM, REST, GraphQL, WebSockets, OAuth / JWT, Auth0, Keycloak
+- **Data & messaging:** PostgreSQL, ClickHouse, MongoDB, DynamoDB, Redis, RabbitMQ, Kafka, SQS
+- **Payments & integrations:** Stripe, Coinflow, PaymentIQ, crypto payments, KYC, Twilio, SendGrid, game provider APIs
+- **DevOps:** AWS, Docker, Kubernetes, Terraform, Vercel, Cloudflare, GitHub Actions, Sentry, Datadog, Grafana, OpenTelemetry, Nx, Turborepo
+- **Frontend:** React, Next.js, TypeScript, Konva.js, Tailwind, micro-frontends, SSR & SEO, i18n, accessibility (WCAG)
 - **Testing:** Playwright, Vitest, Jest, Cypress, React Testing Library
 - **Web3:** ethers.js, Wagmi, Viem, Reown
 - **Architecture:** Feature-Sliced Design, system migrations, API design
